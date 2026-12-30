@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An independent guide to the US cable and broadband business. Explore industry reporting, network engineering, company results and the people behind them.">
+<title>Network Reader — Cable &amp; broadband</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232548c4'/%3E%3Cpath d='M6 23V10l20 12V9M11 24V5l10 22V7' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{--blue:#234cbd;--ink:#142540;--muted:#536079;--border:#dce2ea;--wash:#eaf0ff;--page:#fbfcfe;--serif:Georgia,'Times New Roman',serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,select,input{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{border:0;background:none;padding:0}
+a{color:inherit;text-decoration:none}
+:is(a,button,input,select):focus-visible{outline:3px solid #5276e4;outline-offset:3px}
+h1,h2,h3,p{margin:0}
+svg{width:19px;height:19px;flex:none;vertical-align:middle}
+.wrap{width:min(1180px,90%);margin:auto}
+.bar{background:white;border-bottom:1px solid var(--border)}
+.top,.brand,nav,nav a,.search,.tools,.save,.export,.filter,.topic,.start,.cardtop,.show,.meta,.eyebrow,.bar-left,footer .wrap,.foot-actions{display:flex;align-items:center}
+.top{height:78px;gap:clamp(28px,5vw,78px);justify-content:space-between}
+.brand{gap:10px;font-size:23px;letter-spacing:-1.1px;white-space:nowrap;font-weight:720}
+.brand svg{width:39px;height:39px}
+nav{gap:32px;align-self:stretch;flex:1}
+nav a{font-size:14px;letter-spacing:.05px;font-weight:550;gap:6px;color:var(--muted);height:100%;white-space:nowrap;border-bottom:3px solid transparent;padding-top:3px}
+nav a.active{color:var(--blue);border-color:currentColor}nav a:hover,.topic:hover,.export:hover{color:var(--blue)}
+nav svg{width:16px}
+#nSaved{font-size:11px;font-weight:650;padding:0 6px;border-radius:6px;background:var(--wash);color:var(--blue)}
+.search{height:40px;min-width:200px;width:clamp(218px,24%,295px);gap:10px;padding:0 11px;border:1px solid #d6dce6;border-radius:9px;background:#f9fafc;color:#67758c;cursor:text}
+.search:focus-within{box-shadow:0 0 0 3px #2450c41a;border-color:#5072cc;background:white}
+.search input{border:0;outline:0;font-size:14px;min-width:0;width:100%;padding:0;background:none;color:var(--ink)}
+.search input::placeholder{color:#65738b}
+kbd{border:1px solid var(--border);border-radius:4px;padding:0 6px;font:13px/20px var(--mono);background:white}
+.hero{background:linear-gradient(105deg,#f1f5ff,#e7f0ff);border-bottom:1px solid #d7e0f0;overflow:hidden}
+.hero .wrap{position:relative;min-height:270px;display:flex;align-items:center}
+.copy{max-width:66%;padding:40px 0 42px;z-index:1}
+.eyebrow,.mini{font:600 11px/1.45 var(--mono);letter-spacing:1.45px;text-transform:uppercase;color:var(--blue)}
+.eyebrow{gap:10px}.eyebrow:before{content:"";height:2px;width:28px;background:var(--blue)}
+h1{margin:14px 0 15px;font:normal clamp(40px,4.65vw,65px)/1.07 var(--serif);letter-spacing:-.052em}
+h1 em{color:#234db8;font-weight:400}
+.copy p{font-size:17px;line-height:1.55;color:#425473;max-width:550px;letter-spacing:.03px}
+#scene{width:46%;height:auto;position:absolute;right:-4.5%;bottom:0;max-height:100%}
+main{padding-top:38px;padding-bottom:58px;min-height:54vh}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px}
+aside{align-self:start;position:sticky;top:25px}
+aside>.mini{display:block;color:#68768e;margin:10px 0 18px 10px}
+.topic{border-radius:7px;color:#4d5d76;text-align:left;font-size:14px;padding:11px 10px;width:100%;gap:10px;margin-bottom:4px;font-weight:500}
+.topic span{flex:1}.topic small{font:12px var(--mono);opacity:.85}
+.topic.active{background:#e8efff;color:#1b49bf;font-weight:650}
+.topic svg{width:18px}.topic:hover{background:#eff3fc}
+hr{border:0;border-top:1px solid var(--border);margin:20px 0}
+.export{gap:9px;padding:7px 10px;font-size:13px;font-weight:550;color:var(--muted)}
+.export svg{width:16px}
+.tools{gap:12px;justify-content:space-between;margin-bottom:20px;min-height:39px}
+.start{gap:10px}
+.start svg{color:var(--blue);width:23px;height:23px}
+h2{font-size:24px;line-height:1.2;font-weight:660;letter-spacing:-.75px}
+.filter{padding:0;position:relative;background:white;font-size:13px;border:1px solid #d5deeb;line-height:1.3;border-radius:8px;font-weight:500}
+.filter svg{position:absolute;pointer-events:none;width:16px;height:16px;left:12px}
+.filter svg:last-child{width:14px;left:auto;right:10px}
+select{appearance:none;-webkit-appearance:none;background:transparent;border:0;padding:10px 31px 10px 36px;border-radius:8px;max-width:100%}
+.filter:hover{border-color:#8ca0c4}
+.mobile{display:none}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:white;border:1px solid var(--border);border-radius:12px;position:relative;padding:19px 19px 18px;box-shadow:0 2px 3px #101d3b03;display:flex;flex-direction:column;transition:border-color .16s,box-shadow .16s}
+.card:hover,.card:focus-within{border-color:#95abdd;box-shadow:0 4px 14px #234da00d}
+.cardtop{gap:10px;margin-bottom:17px}
+.tile{width:39px;height:39px;border-radius:10px;display:grid;place-items:center;background:var(--bg);color:var(--fg);flex:none}
+.tile svg{width:22px;height:22px}
+.kind{font-size:12px;line-height:1.3;font-weight:550;color:#5c6b82}
+.save{margin:-5px -6px -5px auto;padding:7px;position:relative;z-index:2;color:#687990;border-radius:6px}
+.save[aria-pressed=true],.save:hover{color:var(--blue);background:var(--wash)}
+.save[aria-pressed=true] svg{fill:currentColor}
+h3{font-size:19px;letter-spacing:-.53px;font-weight:665;line-height:1.25}
+h3 a:after{content:"";position:absolute;inset:0;border-radius:12px}
+h3 a:focus-visible{outline:none}h3 a:focus-visible:after{outline:2px solid var(--blue)}
+h3 svg{width:16px;height:16px;vertical-align:baseline;margin:0 0 -1px 4px;color:#7789a4}
+.card:hover h3,.card:hover h3 svg,h3 a:focus-visible{color:var(--blue)}
+.card p{color:#52617a;font-size:14px;line-height:1.55;margin-top:9px;flex:1}
+.meta{color:#65758c;font:11.5px/1.5 var(--mono);margin-top:19px;gap:7px;overflow-wrap:anywhere}
+.meta:before{content:"";height:5px;width:5px;background:var(--fg);border-radius:50%;flex:none}
+.section{margin-top:38px}
+.section h2{margin-bottom:18px}
+.pale{font-size:13px;letter-spacing:0;color:var(--muted);font-weight:400;margin-left:4px}
+.empty{text-align:center;background:white;border-radius:12px;padding:50px 20px;border:1px solid var(--border)}
+.empty p,.intro{color:var(--muted);margin:10px 0 18px;font-size:15px}
+.cta{color:white;background:var(--blue);border-radius:8px;padding:9px 18px;font-weight:600;font-size:14px}
+footer{border-top:1px solid var(--border);background:#f5f8fc}
+footer .wrap{padding:26px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+.foot-actions{gap:18px}
+footer a{font-weight:600;color:var(--blue)}
+.path{padding:24px 0 30px;border-top:1px solid var(--border)}
+.path h2{font:normal 30px/1.15 var(--serif);letter-spacing:-.7px;margin:7px 0 8px}
+.path>p{color:var(--muted);font-size:15px;margin:0 0 18px;max-width:820px}
+.path .grid{gap:15px}
+.path .cardtop:before{content:attr(data-step);font:600 12px var(--mono);color:var(--blue)}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:6;color:white;background:#172a47;border-radius:10px;box-shadow:0 4px 20px #14254022;font-size:14px;padding:12px 20px;max-width:94%;text-align:center}
+#toast:empty,[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1160px){.layout{grid-template-columns:200px minmax(0,1fr);gap:26px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.top{gap:34px}nav{gap:23px}.copy p{max-width:86%;font-size:16px}.hero .wrap{min-height:230px}.path .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:930px){.wrap{width:92%}.brand{font-size:21px}.top{gap:24px}nav{gap:18px}.search{min-width:160px}kbd{display:none}.layout{display:block}aside{display:none}.mobile{display:flex}.tools{flex-wrap:wrap}.tools .start{margin-right:auto}.path .grid{grid-template-columns:1fr}.path .card{padding:16px}.path .cardtop{margin-bottom:8px}.path .meta{margin-top:10px}.copy{max-width:64%}.copy p{max-width:94%}}
+@media(max-width:790px){.top{height:auto;flex-wrap:wrap;gap:8px 15px;padding-top:15px}.search{width:38%}nav{order:3;flex-basis:100%;height:46px;gap:27px}.hero .wrap{min-height:200px}.copy{padding:26px 0;max-width:70%}#scene{right:-11%}h1{font-size:clamp(32px,5.2vw,43px)}.eyebrow{font-size:10px}.copy p{font-size:15px;line-height:1.45}main{padding-top:26px}}
+@media(max-width:620px){.wrap{width:90%}.brand{gap:7px;font-size:19px}.brand svg{width:31px;height:31px}.search{min-width:0;width:42%;padding:0 9px;font-size:14px;gap:6px;height:36px}.search input{font-size:16px}.search input::placeholder{font-size:13px}.search svg{width:16px}nav{gap:0;justify-content:space-between}nav a{font-size:14px}.hero .wrap{min-height:0;display:block}.copy{max-width:100%;position:relative;padding:27px 0 0}.copy p{font-size:15px;max-width:100%}h1{font-size:clamp(34px,8.7vw,46px);margin:11px 0}#scene{width:100%;height:115px;position:relative;right:-8%;display:block;margin-top:-2px;max-width:none}.tools{gap:14px 10px;margin-bottom:15px}.tools .start{flex-basis:100%}.tools .filter{flex:1;min-width:0}.filter select{width:100%;padding-right:20px;text-overflow:ellipsis;font-size:13px}.filter svg:last-child{right:7px}h2{font-size:22px}.grid{grid-template-columns:1fr;gap:12px}.card{padding:17px}.cardtop{margin-bottom:12px}.tile{width:33px;height:33px;border-radius:8px}.tile svg{width:19px;height:19px}.card p{font-size:14.5px;margin-top:6px}.meta{margin-top:12px}.section{margin-top:28px}.path h2{font-size:26px}.foot-actions{justify-content:space-between;width:100%}.foot-actions .export{padding-left:0}.intro{font-size:14px}#toast{width:max-content}}
+@media(max-width:370px){.brand{font-size:17px}.brand svg{width:27px}.top{gap:5px}.search{width:41%}nav a{font-size:13px}.filter svg:first-child{display:none}.filter select{padding-left:9px}}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap top">
+    <a href="#library" class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="#244fc1" stroke-width="3.2" stroke-linecap="round"><path d="M4 31V15l24 16V7"/><path d="M10 33V9l24 16V9"/><path d="M16 33V20m6 0V7"/></g><circle cx="34" cy="5" r="3" fill="#ec643c"/></svg>Network Reader</a>
+    <nav aria-label="Main">
+      <a href="#library">Library</a>
+      <a href="#paths">Reading paths</a>
+      <a href="#saved"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg>Saved <span id="nSaved">0</span></a>
+    </nav>
+    <label class="search"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-width="1.9" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input id="search" aria-label="Search sources" type="search" autocomplete="off" placeholder="Search sources"><kbd>/</kbd></label>
+  </div>
+</header>
+<div class="hero">
+ <div class="wrap">
+  <div class="copy"><div class="eyebrow">US cable &amp; telecom</div>
+  <h1>The business of <em>broadband</em></h1>
+  <p>Explore how networks are built, why customers switch and where providers make money.</p></div>
+  <svg id="scene" viewBox="0 0 540 267" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+   <defs>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#7f9fdb" opacity=".55"/></pattern>
+    <pattern id="windows" width="9" height="12" patternUnits="userSpaceOnUse"><path fill="#4b70bf" d="M1 1h3v6H1z"/></pattern>
+    <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path stroke="#4168b8" stroke-width=".8" d="M1 0v6"/></pattern>
+    <g id="tower" stroke="#2d5ab3" fill="#d8e6ff" stroke-width="1.6" stroke-linejoin="round">
+     <path d="M-19 1 0-126 19 1Z"/><path d="m-17-4 30-20-22-21 15-17-9-18 6-22M17-4l-30-20 22-21-15-17 9-18-6-22" fill="none"/>
+     <path d="M-19-103h38M0-133v35M-14-107l14 14 14-14"/>
+     <path d="M-20-112h6v22h-6zM14-112h6v22h-6zM-3-118h6v23h-6z" fill="#fafcff"/>
+     <circle cy="-130" r="4.5" fill="#ea633a" stroke="white"/>
+    </g>
+    <g id="house" stroke="#2a55a9" stroke-width="1.35" stroke-linejoin="round">
+     <path d="M0 0v-39l22-16 23 16V0Z" fill="#f6faff"/><path d="M45 0v-39h48V0Z" fill="#c1d5f9"/>
+     <path d="m-5-37 27-21h51l24 21H44L22-54 0-37Z" fill="#698fd5"/>
+     <path d="M22-58h51l24 21H45Z" fill="url(#lines)"/>
+     <path d="M64-52v-14h8v14M9-2v-21h11V0" fill="#e0edff"/>
+     <path d="M28-24h8v10h-8zM54-24h8v10h-8zM74-24h8v10h-8z" fill="#4770bc"/>
+     <path d="M20-42h5v6h-5z" fill="#f58b60" stroke="none"/>
+    </g>
+    <g id="tree" fill="#b1ccfa" stroke="#325fb0" stroke-width="1.4" stroke-linecap="round">
+     <path d="M0-12C-24-10-9-60 0-62 9-60 24-10 0-12Z"/><path d="M0-46V1m0-20-7-9m7-4 5-6" fill="none"/>
+    </g>
+    <g id="pole" fill="#2a55a9" stroke="#2a55a9" stroke-linecap="round">
+     <path d="M-2 0v-130h4V0z"/><path stroke-width="3" d="M-20-120h40M-13-103h26"/><path fill="none" stroke-width="2" d="M-12-120 0-106l12-14M-16-124v5m32-5v5"/>
+     <rect x="2" y="-87" width="9" height="15" rx="2" fill="#c8dbfb"/>
+    </g>
+   </defs>
+   <path fill="url(#dots)" d="M70 13h458v232H70Z"/>
+   <circle cx="333" cy="167" r="118" fill="#dce9ff" opacity=".95"/>
+   <g fill="none" stroke="#678bd0" stroke-width="1.25" stroke-linecap="round">
+    <path d="M67 205q53-35 114-22t145-6q104-39 206 1v71H67" fill="#d0e1fc" stroke="none"/>
+    <path d="M80 215q74-36 160-5t186-17q58-22 120-3v69H80" fill="#b9d2fa" stroke="none"/>
+    <path d="M72 108h70m-49-5h37m245-48h47m-42-5h24M224 64h25m-91 75h29" stroke="#9fb8e9"/>
+    <g transform="translate(327 74)" stroke="#3d70d4" stroke-width="1.7"><path d="M-13-13a18 18 0 0 0 0 26M13-13a18 18 0 0 1 0 26M-22-22a31 31 0 0 0 0 44M22-22a31 31 0 0 1 0 44M-31-31a44 44 0 0 0 0 62M31-31a44 44 0 0 1 0 62"/></g>
+   </g>
+   <use href="#tower" transform="translate(327 222) scale(1.14)"/>
+   <g fill="#e2edff" stroke="#3461b3" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M398 224v-98h18v-12h25v12h13v98z"/><path d="M411 138h32v80h-32z" fill="url(#windows)" stroke="none"/>
+    <path d="M449 221V98l41-10 18 10v123z"/><path d="M490 88v133h18V98Z" fill="url(#lines)"/><path d="M456 106h29v112h-29z" fill="url(#windows)" stroke="none"/>
+    <path d="M472 92V73m5 17V81"/><path d="M486 227v-75h40v75" fill="#b7cff9"/><path d="M493 159h29v52h-29z" fill="url(#windows)" stroke="none"/>
+   </g>
+   <use href="#tree" transform="translate(386 223) scale(1.04)"/><use href="#tree" transform="translate(177 225) scale(.9)"/>
+   <use href="#pole" transform="translate(139 218) scale(.94)"/><use href="#pole" transform="translate(271 219) scale(.61)"/>
+   <g stroke="#2d58a9" fill="none" stroke-width="1.25">
+    <path d="M-20 42q66 89 144 59 67 71 137 42 51 54 119 36M-20 57q86 95 174 44 54 63 127 42 50 47 131 37M-20 80q66 83 160 42 65 68 130 34"/>
+    <path d="M140 138q7 42 78 55M140 144q-18 35-63 30"/>
+   </g>
+   <use href="#house" transform="translate(43 225) scale(.86)"/><use href="#house" transform="translate(191 225) scale(.98)"/><use href="#house" transform="translate(354 226) scale(.81)"/>
+   <use href="#tree" transform="translate(159 225) scale(.6)"/><use href="#tree" transform="translate(448 227) scale(.81)"/>
+   <path fill="#bed5f7" d="M12 225h524v42H12Z"/>
+   <path stroke="#4169b6" stroke-width="1.3" d="M10 225h525"/>
+   <g fill="none" stroke="#2454b6" stroke-width="2">
+    <path d="M-25 239h125q11 0 11-10v-16M-25 247h218q18 0 18-15v-18M-25 255h332q19 0 19-15v-22M110 239h242q16 0 16-16v-12M327 250h120q25 0 25-22v-23M471 244h70"/>
+   </g>
+   <g fill="#e95e37" stroke="#fff" stroke-width="1.6">
+    <circle cx="111" cy="215" r="4"/><circle cx="211" cy="216" r="4"/><circle cx="326" cy="218" r="4"/><circle cx="368" cy="212" r="4"/><circle cx="472" cy="205" r="4"/>
+   </g>
+   <defs><linearGradient id="fade"><stop stop-color="#eef4ff"/><stop offset="1" stop-color="#eef4ff" stop-opacity="0"/></linearGradient></defs>
+   <path fill="url(#fade)" d="M0 0h96v267H0Z"/>
+  </svg>
+ </div>
+</div>
+<main id="main" class="wrap">
+ <div id="directory" class="layout">
+  <aside><span class="mini">Browse by topic</span><div id="topicList"></div><hr><button class="export" data-export>Export bookmarks</button></aside>
+  <section aria-labelledby="heading">
+   <div class="tools">
+    <div class="start"><h2 id="heading">Start here</h2></div>
+    <label class="filter mobile"><span class="sr">Choose a topic</span><select id="topic"></select></label>
+    <label class="filter"><span class="sr">Choose a format</span><select id="format"></select></label>
+   </div>
+   <p id="intro" class="intro" hidden></p>
+   <div id="results"></div>
+   <div class="sr" role="status" id="status"></div>
+  </section>
+ </div>
+ <section id="paths" hidden><h2>Reading paths</h2><p class="intro">Pick a question. Follow three sources in order, then try to answer it in your own words.</p><div id="lessons"></div></section>
+</main>
+<footer><div class="wrap"><span>Network Reader &nbsp; / &nbsp; Independent guide · December 2026</span><div class="foot-actions"><button class="export" data-export>Export bookmarks</button><a href="#top" id="back">Back to top ↑</a></div></div></footer>
+<div id="toast" role="status"></div>
+<noscript>This directory needs JavaScript to filter sources. Open it in a browser with JavaScript enabled.</noscript>
+<script>
+// Source catalog. Append [title, URL, format, topic codes, short note] to add an entry.
+// The first six are featured. Reading paths refer to the zero-based row numbers below.
+const catalog = [
+  ["Comcast financials", "https://www.cmcsa.com/financials", "operator", "bm", "Compare residential and business margins, cash flow and network investment in the quarterly Trending Schedule."],
+  ["The Sunday Brief", "https://sundaybrief.com/", "blog", "bm", "Jim Patterson compares what households pay for broadband and mobile, and how operators compete to keep them."],
+  ["Light Reading", "https://www.lightreading.com/network-technology/cable-technology", "blog", "bn", "Follow Jeff Baumgartner’s coverage of cable deals, pricing and network rollouts. Which services can customers order today?"],
+  ["Telecom Minute Weekly", "https://www.reconanalytics.com/telecom-minute-weekly/", "blog", "bm", "Get a free Friday roundup of US internet, wireless and TV. Compare new offers with the ones they aim to replace."],
+  ["CableLabs", "https://www.cablelabs.com/blog", "blog", "n", "See how DOCSIS upgrades improve broadband over existing coaxial cable and what changes inside the home."],
+  ["TVREV", "https://www.tvrev.com/author/alan/", "blog", "v", "Alan Wolk follows the money in sports rights, advertising and streaming. Who controls the TV home screen?"],
+  ["Jeff Baumgartner", "https://www.linkedin.com/in/jeff-baumgartner-036ba829", "linkedin", "bnv", "Light Reading’s cable reporter covers broadband, pay TV, deals and DOCSIS rollouts."],
+  ["Vikash Harlalka", "https://www.linkedin.com/in/vikash-harlalka", "linkedin", "bm", "New Street Research analyst covering cable economics and how households choose a provider when they move."],
+  ["Roger Entner", "https://www.linkedin.com/in/rogerentner", "linkedin", "mb", "Recon Analytics founder studying how price, billing and bundles affect customer loyalty."],
+  ["Eric Jagher", "https://www.linkedin.com/in/eric-jagher", "linkedin", "mb", "Follow product decisions at Xfinity, especially the price of adding more phone lines to a household."],
+  ["Jenifer Robertson", "https://www.linkedin.com/in/jeniferlrobertson", "linkedin", "bm", "Compare how AT&T sells wireless to fiber customers with how cable companies sell mobile to internet customers."],
+  ["Rosemary Cochran", "https://www.linkedin.com/in/rosemary-cochran-717a18b", "linkedin", "e", "Compare providers in Vertical Systems Group’s rankings. Check whether a chart counts sites, ports or revenue."],
+  ["Alan Wolk", "https://www.linkedin.com/in/alanwolk", "linkedin", "v", "TVREV analyst covering who gets paid when audiences shift from traditional TV to streaming."],
+  ["Elad Nafshi", "https://www.linkedin.com/in/eladnafshi", "linkedin", "n", "Follow Comcast’s engineering decisions on network upgrades, automated fault detection and reliability."],
+  ["Justin Colwell", "https://www.linkedin.com/in/justin-colwell-999a831", "linkedin", "nm", "Follow Spectrum’s approach to home Wi-Fi, mobile integration and cable infrastructure."],
+  ["Mike Dano", "https://www.linkedin.com/in/mikedano", "linkedin", "m", "Ookla analyst covering where 5G home internet competes with wired broadband on performance."],
+  ["@thebauminator", "https://x.com/thebauminator", "x", "bnv", "Jeff Baumgartner shares cable industry reporting and new stories."],
+  ["@RogerEntner", "https://x.com/RogerEntner", "x", "bm", "Roger Entner covers wireless pricing, broadband competition and subscriber behavior."],
+  ["@sherman4949", "https://x.com/sherman4949", "x", "v", "Alex Sherman tracks sports rights, TV distribution deals and competition for live audiences."],
+  ["@mikeddano", "https://x.com/mikeddano", "x", "m", "Mike Dano covers spectrum, wireless carriers and fixed wireless access."],
+  ["@broadbandcensus", "https://x.com/broadbandcensus", "x", "p", "Broadband Breakfast follows US funding, permitting and rural connectivity policy."],
+  ["Comcast investor talks", "https://www.cmcsa.com/events-and-presentations/", "operator", "bm", "Search the Q&A for churn, mobile lines, enterprise services and network investment. Compare answers across quarters."],
+  ["Charter & Spectrum", "https://ir.charter.com/financial-information/quarterly-results", "operator", "bn", "Benchmark Spectrum’s internet losses, mobile bundles and capital costs. Check which periods include Cox."],
+  ["AT&T", "https://investors.att.com/financial-reports/quarterly-earnings", "operator", "mb", "Separate fiber growth from fixed wireless additions and migrations from older services in AT&T’s earnings."],
+  ["Verizon", "https://www.verizon.com/about/investors/financial-reporting/quarterly-earnings", "operator", "mb", "Compare fiber and fixed wireless in Verizon’s quarterly results. Separate acquisitions from organic growth."],
+  ["T-Mobile", "https://investor.t-mobile.com/financials/quarterly-results", "operator", "mb", "Compare 5G home internet and fiber expansion in T-Mobile’s results. Look for signs of local capacity limits."],
+  ["Starlink network update", "https://starlink.com/networkupdate", "operator", "mn", "Check SpaceX’s account of satellite capacity and peak-hour performance, especially in rural markets."],
+  ["Xfinity broadband labels", "https://www.xfinity.com/broadband-labels", "operator", "bm", "Compare the ongoing monthly price with the promotional price. Check fees, equipment and conditions before comparing offers."],
+  ["The proposed Comcast split", "https://www.cmcsa.com/node/45796", "article", "bv", "Read the June 2026 proposal for NBCUniversal and Sky. How do TV distribution and content ownership differ?"],
+  ["Antenna", "https://www.antenna.live/insights", "report", "v", "Track subscriptions, cancellations and reactivations. Test whether a streaming bundle keeps people paying longer."],
+  ["Nielsen’s The Gauge", "https://www.nielsen.com/data-center/the-gauge/", "report", "v", "Track how Americans divide TV viewing time between cable, broadcast and streaming."],
+  ["Xumo", "https://www.xumo.com/press", "operator", "v", "Comcast and Charter share a streaming venture. Follow device distribution, the home screen and the ads sold through it."],
+  ["AdExchanger", "https://www.adexchanger.com/ctv/", "blog", "v", "Learn how advertisers buy streaming inventory and how platforms measure the audience they actually reach."],
+  ["Vertical Systems Group", "https://verticalsystems.com/leaderboards/", "report", "e", "Compare Comcast Business with AT&T and Verizon in enterprise Ethernet, managed networks and buildings connected to fiber."],
+  ["Comcast Business", "https://business.comcast.com/about-us/press-releases", "operator", "e", "Watch how Comcast adds managed networking, security and mobile services to business internet contracts."],
+  ["The state of US broadband", "https://www.cartesian.com/state-of-us-broadband/", "report", "pb", "Cartesian tracks where fiber, cable, wireless and satellite coverage overlap using FCC data."],
+  ["National Broadband Map", "https://broadbandmap.fcc.gov/", "report", "p", "Check which providers report service at a US address. Compare local availability with company subscriber figures."],
+  ["Fiber deployment costs", "https://fiberbroadband.org/wp-content/uploads/2026/01/FBA_Cartesian_Fiber-Deployment-Cost-Annual-Report_2025.pdf", "report", "pn", "Compare the costs of running fiber on poles and digging underground in the 2025 FBA and Cartesian study. PDF."],
+  ["Broadband Breakfast", "https://broadbandbreakfast.com/", "blog", "p", "Watch funding, permitting, labor and materials. Each can delay the first paying customer."],
+  ["OpenVault", "https://openvault.com/resources/ovbi/", "report", "n", "Track upstream usage and heavy users in the quarterly Broadband Insights sample. Some downloads require registration."],
+  ["Inside Comcast’s network", "https://corporate.comcast.com/our-network", "operator", "na", "See Comcast’s approach to reliability, fiber sensing and network automation. Check outcomes against reported repair rates."],
+  ["SCTE TechExpo", "https://techexpo.scte.org/content-library/", "blog", "na", "Find engineering talks on AI, congestion and fault detection. What changed for customers or technicians?"],
+  ["Jeff Heynen at Dell’Oro", "https://www.delloro.com/about/team/jeff-heynen/", "blog", "nb", "Compare spending on cable and fiber equipment with the services operators can offer once it is installed."],
+  ["The Volpe Firm", "https://volpefirm.com/", "blog", "n", "Work through the DOCSIS tutorials on signal quality, shared capacity and network maintenance."],
+  ["RDK Central", "https://rdkcentral.com/", "blog", "nv", "Explore the open-source software behind gateways, home Wi-Fi and video devices."],
+  ["Comcast versus AT&T", "https://sundaybrief.com/3q-earnings-att-vs-comcast-who-is-ahead/", "article", "bm", "Compare the two companies’ Q3 2026 results. How do mobile discounts change revenue per account?"],
+  ["Comcast’s investor Q&A", "https://www.cmcsa.com/static-files/47bd11fd-0720-4503-99f7-bd46f74f2882", "article", "bea", "December 2026. See pages 4–5 for upgrades, 8 for mobile retention, 9 for enterprise and 10 for AI. PDF."],
+  ["When do upgrades pay off?", "https://www.delloro.com/cable-network-upgrades/", "article", "bn", "Dell’Oro asks when faster uploads will translate into fewer cancellations. Look for evidence from comparable markets."],
+  ["Do bundles keep viewers?", "https://www.antenna.live/insights/the-power-of-the-pack-bundling-and-retention", "article", "v", "Antenna compares streaming retention after signup. Consider how discounts affect the revenue earned along the way."],
+  ["AI and technician dispatch", "https://techexpo.scte.org/2026/10/autonomous-hfc-network-operations-an-agentic-ai-system-for-real-time-prioritization-routing-and-technician-dispatch-at-cox-communications/", "article", "na", "Cox presents its approach to AI-assisted field operations. Count repeat outages and missed faults alongside visits avoided."],
+  ["Fierce Network", "https://www.fierce-network.com/broadband", "blog", "bm", "Compare reporting on carrier consolidation, broadband pricing and competing technologies."],
+  ["POTs and PANs", "https://potsandpansbyccg.com/", "blog", "bp", "Doug Dawson explores the economics of running an ISP, including pricing and rural construction."],
+  ["The Week with Roger", "https://www.reconanalytics.com/podcast/", "blog", "bm", "Listen to weekly discussions about the economics behind operator results, promotions and customer churn."],
+  ["The Buildout", "https://www.lightreading.com/keyword/the-buildout", "blog", "p", "Nicole Ferraro tracks new markets. Check whether operators have broken ground or connected their first customers."],
+  ["Streaming Media Blog", "https://www.streamingmediablog.com/", "blog", "vn", "Dan Rayburn looks at streaming delivery costs, content distribution networks and large live events."],
+  ["Comcast Advertising", "https://comcastadvertising.com/insights/research-reports/", "report", "v", "Compare the seller’s case for TV ads with independent data on what people watch."],
+  ["David Barden", "https://www.linkedin.com/in/davidbarden", "linkedin", "bm", "New Street Research analyst covering investment in wireless and fixed networks."],
+  ["Jason Livingood", "https://www.linkedin.com/in/jlivingood", "linkedin", "n", "Learn why calls and games can lag on fast connections, and how low-latency technologies such as L4S help."],
+  ["John Saw", "https://www.linkedin.com/in/john-saw-86101b5", "linkedin", "mn", "Explore T-Mobile’s approach to wireless capacity, satellite coverage and backup connections."],
+  ["Gary Bolton", "https://www.linkedin.com/in/gary-bolton-4597511", "linkedin", "p", "Hear from fiber builders and analysts through the Fiber Broadband Association’s interviews."],
+  ["Evan Shapiro", "https://www.linkedin.com/in/eshap-media-cartographer", "linkedin", "v", "Use his maps of media businesses to see which companies own content, platforms and distribution."],
+  ["Dan Rayburn", "https://www.linkedin.com/in/danrayburn", "linkedin", "nv", "Follow technical and financial questions behind live video delivery."],
+  ["Alex Sherman", "https://www.linkedin.com/in/alex-sherman", "linkedin", "v", "Track the cost of sports rights and how deals change the value of pay TV."],
+  ["Jonathan Carson", "https://www.linkedin.com/in/jonathancarson", "linkedin", "v", "Antenna’s co-founder shares subscription data on cancellations, paid bundles and ad-supported plans."],
+  ["@jlivingood", "https://x.com/jlivingood", "x", "n", "Jason Livingood on network responsiveness, standards and measurement."],
+  ["@danrayburn", "https://x.com/danrayburn", "x", "nv", "Dan Rayburn follows streaming performance and the cost of video distribution."],
+  ["@JBrodkin", "https://x.com/JBrodkin", "x", "pb", "Jon Brodkin covers pricing, consumer complaints and regulation."],
+  ["@CableLabs", "https://x.com/CableLabs", "x", "n", "Cable research and engineering events from the industry standards organization."],
+  ["@Light_Reading", "https://x.com/Light_Reading", "x", "nb", "Industry headlines covering cable operators, telecom networks and equipment vendors."],
+  ["What changed in DOCSIS?", "https://www.cablelabs.com/blog/docsis-technology-past-year-update", "article", "n", "CableLabs explains how operators can add upload capacity and which upgrades require new equipment."],
+  ["Why cable partners with T-Mobile", "https://corporate.charter.com/newsroom/charter-comcast-announce-agreement-to-leverage-t-mobile-5g-for-wireless-business-customers", "article", "me", "See how a home broadband competitor can supply wireless access for business mobile services."],
+  ["Handling record downloads", "https://www.lightreading.com/broadband/how-comcast-prepared-for-its-biggest-broadband-stress-test-yet", "article", "n", "See how caching near the customer changed the demands on Comcast’s network during a major game release."],
+  ["AI and customer service", "https://www.cmcsa.com/static-files/0af34bca-95e8-465d-88c1-d78f5bcf5b68", "article", "ab", "Read Comcast’s Q3 2026 call. Can fewer support contacts be attributed to AI, and did issues get resolved? PDF."],
+  ["AT&T access network tools", "https://about.att.com/innovation/intellectualproperty/ip_technology/fiber_broadband_access.html", "operator", "pe", "See how software can rank potential build locations and weigh expected revenue against construction costs."],
+  ["Measuring reliability", "https://www.opensignal.com/our-approach/broadband-metrics", "report", "n", "Explore how Opensignal measures reliability from the customer’s perspective, including successful everyday tasks."]
+];
+const topics = {
+ all:['All topics','all'], b:['Business & finance','chart'], n:['Network engineering','network'],
+ p:['Buildout & policy','map'], m:['Mobile & wireless','tower'], v:['TV & advertising','tv'],
+ e:['Enterprise services','building'], a:['AI & automation','cpu']
+};
+const formats = {
+ all:'All formats', blog:'Blogs & news',article:'Articles & talks',report:'Research & data',
+ operator:'Operator pages',linkedin:'LinkedIn',x:'X / Twitter'
+};
+const palette={
+ blog:['#e5edff','#2452ba','news'],article:['#e7eefd','#3254ae','book'],
+ report:['#def1ef','#126755','chart'],operator:['#e1eeff','#2f5ea9','building'],
+ linkedin:['#e2effc','#0963a5','linkedin'],x:['#edf0f5','#22354a','x']
+};
+const feature=[
+ ['#e4edff','#234cb0','chart','Financials'],['#ffecdb','#ae5018','news','Newsletter'],
+ ['#e1f2eb','#177464','signal','Industry news'],['#f0e7ff','#7248aa','mail','Newsletter'],
+ ['#dff3fc','#146f92','network','Engineering blog'],['#ffe6e5','#a44246','tv','Media analysis']
+];
+const icons={
+ all:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+ chart:'<path d="M3 3v18h18M7 17v-5m6 5V6m6 11V9"/>',
+ news:'<path d="M6 20h13a2 2 0 0 0 2-2V4H6v14a2 2 0 0 1-4 0V8h4M10 8h7m-7 4h7m-7 4h4"/>',
+ signal:'<path d="M2 13h5l3-8 4 14 3-9 2 3h3"/>',
+ mail:'<rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
+ network:'<circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M10.5 8 6.5 15m7-7 4 7m-9 3h7"/>',
+ map:'<path d="M3 6 9 3l6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/>',
+ tower:'<circle cx="12" cy="8" r="1.5"/><path d="m9 21 3-11 3 11m-5-3h4M8 4a5.6 5.6 0 0 0 0 8m8-8a5.6 5.6 0 0 1 0 8M5 1.5a9.5 9.5 0 0 0 0 13M19 1.5a9.5 9.5 0 0 1 0 13"/>',
+ tv:'<rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8m-6-13 5 3-5 3Z"/>',
+ building:'<path d="M3 21h18M5 21V4l10-2v19m0-13h5v13M9 7h2m-2 4h2m-2 4h2"/>',
+ cpu:'<rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3M9 9h6v6H9Z"/>',
+ book:'<path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/>',
+ bookmark:'<path d="M6 3h12v18l-6-4-6 4Z"/>',
+ link:'<path d="M6 18 18 6M7 6h11v11"/>',
+ export:'<path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>',
+ filter:'<path d="M3 7h6m4 0h8M3 17h10m4 0h4"/><circle cx="11" cy="7" r="2"/><circle cx="15" cy="17" r="2"/>',
+ down:'<path d="m6 9 6 6 6-6"/>',
+ linkedin:'<path d="M5 10v10m5 0V10m0 5c0-6 9-7 9 0v5" stroke-width="3"/><circle cx="5" cy="5" r="1.2" fill="currentColor"/>',
+ x:'<path d="M4 3h5l12 18h-5zM4 21l6.5-8M14 10l6-7"/>'
+};
+const paths=[
+ ['Business & finance','How does a cable operator earn money?','Compare revenue per household, customer losses and network spending. Can the operator earn more while serving fewer households?',[0,45,21]],
+ ['Network engineering','When is it worth upgrading coax instead of laying fiber?','Compare what can be delivered over existing cable with what a new fiber route would cost. Decide which changes in retention or repair costs would justify the investment.',[69,37,47]],
+ ['Mobile & wireless','Why would an internet provider give away a phone line?','Read a plan, compare the wholesale network agreement and see what management says about cancellations. What happens to revenue once the discount expires?',[27,70,46]],
+ ['Buildout & policy','Where should a provider build next?','Look up an address, check how much competition is arriving and consider the cost of serving it. Estimate how many households must sign up to recover construction costs.',[36,35,73]],
+ ['TV & advertising','Does a streaming bundle keep customers longer?','Compare viewing time with paid subscriptions. Ask who benefits when a viewer switches from cable TV to an ad-supported streaming app.',[30,48,32]],
+ ['Enterprise services','What can a provider sell beyond a business internet line?','Compare product announcements with market share and reported results. Look for evidence that managed services generate recurring revenue.',[34,33,0]],
+ ['AI & automation','Can automation lower costs without hurting service?','Compare AI-assisted support and field dispatch. Track repeat calls, time to restore service and customer experience alongside the cost of each visit.',[72,49,74]]
+];
+const $=id=>document.getElementById(id);
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">'+icons[k]+'</svg>';
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const normalize=s=>s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,'');
+const savedKey='network-reader:saved:1';
+let saved=new Set(),timer,topic='all',kind='all',mode='library',view=[];
+try{saved=new Set(JSON.parse(localStorage.getItem(savedKey)||'[]'))}catch{}
+function toast(s){$('toast').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',2450)}
+const rows=catalog.map(([title,href,type,tags,note],i)=>{
+ const host=new URL(href).hostname.replace(/^www\./,'');
+ const text=normalize([title,host,formats[type],note,...[...tags].map(t=>topics[t][0])].join(' '));
+ return {i,title,href,type,tags,note,host,text};
+});
+function card(r,step=0){
+ const {i,title,href,type,tags,note,host}=r;
+ const [bg,fg,mark,label]=feature[i]||palette[type];
+ const kept=saved.has(href);
+ const meta=type==='linkedin'||type==='x'?topics[tags[0]][0]:host;
+ return '<article class="card" style="--bg:'+bg+';--fg:'+fg+'"><div class="cardtop" data-step="'+(step?'0'+step:'')+'">'+
+ '<div class="tile">'+icon(mark)+'</div><span class="kind">'+esc(label||formats[type])+'</span>'+
+ '<button class="save" data-save="'+i+'" aria-pressed="'+kept+'" aria-label="Save '+esc(title)+'" title="'+(kept?'Remove from saved':'Save for later')+'">'+icon('bookmark')+'</button></div>'+
+ '<h3><a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+icon('link')+'</a></h3>'+
+ '<p>'+esc(note)+'</p><div class="meta">'+esc(meta)+'</div></article>';
+}
+const grid=list=>'<div class="grid">'+list.map(r=>card(r)).join('')+'</div>';
+const panel=(name,list)=>!list.length?'':'<section class="section"><h2>'+esc(name)+' <span class="pale">'+list.length+'</span></h2>'+grid(list)+'</section>';
+function render(){
+ const kept=rows.filter(r=>saved.has(r.href));
+ $('nSaved').textContent=kept.length;
+ document.querySelectorAll('nav a').forEach(a=>{
+   const on=a.hash==='#'+mode;a.classList.toggle('active',on);
+   if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+ });
+ const guided=mode==='paths',personal=mode==='saved';
+ $('directory').hidden=guided;$('paths').hidden=!guided;
+ if(guided){
+  view=[...new Set(paths.flatMap(p=>p[3]))].map(i=>rows[i]);
+  $('lessons').innerHTML=paths.map(([subject,q,brief,ids])=>'<section class="path"><span class="mini">'+esc(subject)+'</span><h2>'+esc(q)+'</h2><p>'+esc(brief)+'</p><div class="grid">'+ids.map((i,n)=>card(rows[i],n+1)).join('')+'</div></section>').join('');
+  return;
+ }
+ $('lessons').replaceChildren();
+ const words=$('search').value.trim().toLowerCase().split(/\s+/).map(normalize).filter(Boolean);
+ const matches=(personal?kept:rows).filter(r=>(kind==='all'||kind===r.type)&&words.every(w=>r.text.includes(w)));
+ const byTopic=t=>t==='all'?matches:matches.filter(r=>r.tags.includes(t));
+ view=byTopic(topic);
+ $('topicList').innerHTML=Object.entries(topics).map(([t,[name,mark]])=>'<button class="topic '+(topic===t?'active':'')+'" data-topic="'+t+'" aria-pressed="'+(topic===t)+'">'+icon(mark)+'<span>'+esc(name)+'</span><small>'+byTopic(t).length+'</small></button>').join('');
+ $('topic').value=topic;$('format').value=kind;
+ const home=!personal&&!words.length&&topic==='all'&&kind==='all';
+ $('heading').textContent=home?'Start here':(personal?'Saved':words.length?'Search results':topic==='all'?formats[kind]:topics[topic][0])+' ('+view.length+')';
+ $('status').textContent=view.length+' sources';
+ $('intro').hidden=!personal||!kept.length;
+ $('intro').textContent='Your saved sources are stored in this browser. Export them to take them to another device.';
+ if(home){
+  const rest=view.slice(6);
+  $('results').innerHTML=grid(view.slice(0,6))+
+   panel('Articles & talks',rest.filter(r=>r.type==='article'))+
+   panel('Blogs & news',rest.filter(r=>r.type==='blog'))+
+   panel('Research & data',rest.filter(r=>r.type==='report'))+
+   panel('Operator pages',rest.filter(r=>r.type==='operator'))+
+   panel('People on LinkedIn',rest.filter(r=>r.type==='linkedin'))+
+   panel('Accounts on X',rest.filter(r=>r.type==='x'));
+ }else if(view.length){$('results').innerHTML=grid(view)}
+ else{
+  const noSaved=personal&&kept.length===0;
+  $('results').innerHTML='<div class="empty"><h3>'+(noSaved?'Your reading list is empty':'No matching sources')+'</h3><p>'+(noSaved?'Use the bookmark on any source to save it in this browser.':'Try a name, a topic or a broader format.')+'</p><button class="cta" id="reset">'+(noSaved?'Browse library':'Clear filters')+'</button></div>';
+ }
+}
+function reset(){topic=kind='all';$('search').value=''}
+function openMode(name){
+ mode=['library','paths','saved'].includes(name)?name:'library';
+ reset();render();window.scrollTo(0,0);
+}
+function exportLinks(){
+ if(!view.length){toast('There are no matching sources to export.');return}
+ const lines=['<!DOCTYPE NETSCAPE-Bookmark-file-1>','<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">','<TITLE>Network Reader</TITLE>','<H1>Network Reader</H1>','<DL><p>','<DT><H3>Network Reader</H3>','<DL><p>'];
+ for(const [key,label] of Object.entries(formats)){
+  const set=view.filter(r=>r.type===key);if(!set.length)continue;
+  lines.push('<DT><H3>'+esc(label)+'</H3>','<DL><p>');
+  for(const r of set)lines.push('<DT><A HREF="'+esc(r.href)+'">'+esc(r.title)+'</A>','<DD>'+esc(r.note));
+  lines.push('</DL><p>');
+ }
+ lines.push('</DL><p>','</DL><p>');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/html;charset=UTF-8'}));a.download='network-bookmarks.html';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),15000);
+}
+$('topic').innerHTML=Object.entries(topics).map(([k,v])=>'<option value="'+k+'">'+esc(v[0])+'</option>').join('');
+$('format').innerHTML=Object.entries(formats).map(([k,v])=>'<option value="'+k+'">'+esc(v)+'</option>').join('');
+document.querySelectorAll('.filter').forEach(el=>{el.insertAdjacentHTML('afterbegin',icon('filter'));el.insertAdjacentHTML('beforeend',icon('down'))});
+document.querySelectorAll('[data-export]').forEach(el=>{el.insertAdjacentHTML('afterbegin',icon('export'));el.addEventListener('click',exportLinks)});
+$('topic').onchange=e=>{topic=e.target.value;render()};
+$('format').onchange=e=>{kind=e.target.value;render()};
+$('search').addEventListener('input',()=>{
+ if(mode==='paths'){mode='library';history.replaceState(null,'','#library')}
+ render();
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='/'&&e.target!==$('search')&&!e.metaKey&&!e.ctrlKey&&!e.altKey){e.preventDefault();$('search').focus()}
+});
+document.addEventListener('click',e=>{
+ const tab=e.target.closest('nav a,.brand');
+ if(tab){e.preventDefault();if(location.hash!==tab.hash)history.pushState(null,'',tab.hash);openMode(tab.hash.slice(1));return}
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='reset'){if(mode==='saved'&&!rows.some(r=>saved.has(r.href))){location.hash='library';openMode('library')}else{reset();render()}return}
+ if(b.dataset.topic){topic=b.dataset.topic;render();$('topicList').querySelector('.active').focus({preventScroll:true});if($('directory').getBoundingClientRect().top<0)$('directory').scrollIntoView();return}
+ if(b.dataset.save===undefined)return;
+ const r=rows[Number(b.dataset.save)],keep=!saved.has(r.href);
+ if(keep)saved.add(r.href);else saved.delete(r.href);
+ let persistent=true;
+ try{localStorage.setItem(savedKey,JSON.stringify([...saved]))}catch{persistent=false}
+ const y=window.scrollY;
+ if(mode==='saved'){render();window.scrollTo(0,y)}
+ else{
+  document.querySelectorAll('[data-save="'+r.i+'"]').forEach(el=>{el.setAttribute('aria-pressed',String(keep));el.title=keep?'Remove from saved':'Save for later'});
+  $('nSaved').textContent=rows.filter(item=>saved.has(item.href)).length;
+ }
+ toast(keep?(persistent?'Saved in this browser':'Saved for this session only'):'Removed from saved');
+});
+$('back').onclick=e=>{e.preventDefault();window.scrollTo(0,0)};
+window.addEventListener('hashchange',()=>openMode(location.hash.slice(1)));
+openMode(location.hash.slice(1));
+</script>
+</body></html>
